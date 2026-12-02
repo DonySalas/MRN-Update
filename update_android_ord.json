@@ -1,7 +1,7 @@
 {
-    "versionCode": 6,
-    "versionName": "1.4.1",
-    "apkUrl": "https://github.com/DonySalas/MRN-Update/releases/download/apk-v1.4.1/app-release.apk",
-    "releaseNotes": "✨ ¡Nueva actualización disponible!\n\n💸 Opción para retirar o quitar la propina en cuentas que ya la tenían agregada.\n🖨️ Corregido el error que impedía volver a imprimir una cuenta cerrada.\n🪑 Solucionada la falla ocasional al seleccionar mesas al crear una cuenta nueva.",
+    "versionCode": 7,
+    "versionName": "1.5.0",
+    "apkUrl": "https://github.com/DonySalas/MRN-Update/releases/download/apk-v1.5.0/app-release.apk",
+    "releaseNotes": "🚀 ¡Nueva Actualización Disponible! 🚀\nTraemos nuevas mejoras y correcciones para agilizar aún más la toma de pedidos y el control de tus ventas.\n\n🍽️ Mesas y Cuentas \"Para Llevar\"\n- Más mesas disponibles 🪑: Al crear una orden nueva, ahora verás hasta 5 mesas disponibles para elegir (antes solo se mostraban 3), además de la opción \"Para llevar\".\n- Órdenes múltiples corregidas 🔧: Solucionamos el error que impedía agregar más órdenes o productos adicionales a una cuenta \"Para llevar\" después del primer pedido.\n- Mejoras visuales ✨: Ajustes de interfaz para que sea más claro y cómodo agregar nuevas órdenes dentro de una cuenta abierta para llevar.\n\n💳 Métodos de Pago\n- Consumo de Jefes 📋: Agregamos un nuevo método de pago exclusivo para registrar y contabilizar los productos consumidos por los jefes durante el mes.\n\n🔍 Buscador de Productos\n- Búsqueda sin tildes: Ahora el buscador ignora los acentos al escribir (por ejemplo, buscar \"cafe\" mostrará \"café\" automáticamente).",
     "isMandatory": true
 }
